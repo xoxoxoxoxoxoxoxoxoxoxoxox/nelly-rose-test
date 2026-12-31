@@ -1,0 +1,1 @@
+{"name": "Nichts in Ordnung", "short_name": "Nichts in Ordnung", "lang": "de", "start_url": "./", "scope": "./", "display": "standalone", "orientation": "portrait", "background_color": "#0d0c1c", "theme_color": "#0d0c1c", "icons": [{"src": "symbol192.png", "sizes": "192x192", "type": "image/png"}, {"src": "symbol512.png", "sizes": "512x512", "type": "image/png"}]}
